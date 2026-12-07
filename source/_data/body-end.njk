@@ -1,0 +1,85 @@
+<div id="copy-toast" class="copy-toast">已复制优惠码</div>
+<script>
+(function () {
+  function showToast(msg) {
+    var toast = document.getElementById('copy-toast');
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('.copy-code-btn');
+    if (!btn) return;
+    var code = btn.getAttribute('data-code');
+    if (!code) return;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(function () {
+        showToast('已复制优惠码: ' + code);
+      });
+    } else {
+      var input = document.createElement('input');
+      input.value = code;
+      document.body.appendChild(input);
+      input.select();
+      document.execCommand('copy');
+      document.body.removeChild(input);
+      showToast('已复制优惠码: ' + code);
+    }
+  });
+})();
+
+(function () {
+  var homeToc = document.querySelector('.sidebar-home-toc .post-toc');
+  if (!homeToc) return;
+  var links = Array.prototype.slice.call(homeToc.querySelectorAll('a.nav-link[href^="#"]'));
+  if (!links.length) return;
+  var targets = links.map(function (link) {
+    var id = link.getAttribute('href').slice(1);
+    return { link: link, item: link.parentElement, el: document.getElementById(id) };
+  }).filter(function (entry) { return Boolean(entry.el); });
+  if (!targets.length) return;
+
+  function setActive(activeItem) {
+    targets.forEach(function (entry) {
+      entry.item.classList.toggle('active', entry.item === activeItem);
+    });
+  }
+
+  homeToc.addEventListener('click', function (e) {
+    var link = e.target.closest('a.nav-link[href^="#"]');
+    if (!link) return;
+    var id = link.getAttribute('href').slice(1);
+    var targetEl = document.getElementById(id);
+    if (!targetEl) return;
+    e.preventDefault();
+    setActive(link.parentElement);
+    targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (history.replaceState) {
+      history.replaceState(null, '', '#' + id);
+    }
+  });
+
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function () {
+      ticking = false;
+      var current = targets[0];
+      for (var i = 0; i < targets.length; i++) {
+        if (targets[i].el.getBoundingClientRect().top <= 120) {
+          current = targets[i];
+        } else {
+          break;
+        }
+      }
+      setActive(current.item);
+    });
+  }, { passive: true });
+})();
+</script>

@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2026-12-07",
+  "clients": [
+    { "name": "Clash Verge Rev", "platforms": ["Windows", "macOS", "Linux"], "core": "Mihomo", "vless": true, "tun": true, "level": "新手/进阶首选", "note": "2027 桌面端主力，规则分流与 TUN 模式最稳定" },
+    { "name": "FlClash", "platforms": ["Windows", "macOS", "Android"], "core": "Mihomo", "vless": true, "tun": true, "level": "新手友好", "note": "跨平台界面统一，轻量化易上手" },
+    { "name": "Mihomo Party", "platforms": ["Windows", "macOS", "Linux"], "core": "Mihomo", "vless": true, "tun": true, "level": "进阶推荐", "note": "开箱即用，对覆写与 DNS 优化友好" },
+    { "name": "v2rayN", "platforms": ["Windows", "macOS", "Linux"], "core": "Xray / sing-box", "vless": true, "tun": true, "level": "极客经典", "note": "支持自由切换 Xray 与 sing-box 内核" },
+    { "name": "Shadowrocket (小火箭)", "platforms": ["iOS", "iPadOS", "tvOS"], "core": "自研", "vless": true, "tun": true, "level": "iOS 必备", "note": "外区 App Store 买断制，省电且兼容全协议" },
+    { "name": "Stash", "platforms": ["iOS", "macOS", "tvOS"], "core": "Clash/Mihomo", "vless": true, "tun": true, "level": "iOS 进阶", "note": "完美复用桌面端 Clash YAML 配置" },
+    { "name": "sing-box", "platforms": ["Windows", "macOS", "iOS", "Android", "Linux"], "core": "sing-box", "vless": true, "tun": true, "level": "全平台高性能", "note": "新一代统一路由内核，内存占用极低" },
+    { "name": "Hiddify", "platforms": ["Windows", "macOS", "iOS", "Android", "Linux"], "core": "sing-box", "vless": true, "tun": true, "level": "开源全端", "note": "全平台开源客户端，原生支持 VLESS" },
+    { "name": "Karing", "platforms": ["Windows", "macOS", "iOS", "Android"], "core": "sing-box", "vless": true, "tun": true, "level": "多端统一", "note": "内置规则集与多订阅聚合管理" },
+    { "name": "v2rayNG", "platforms": ["Android"], "core": "Xray", "vless": true, "tun": true, "level": "安卓经典", "note": "开源轻量，后台长连接稳定" },
+    { "name": "Clash Meta for Android", "platforms": ["Android"], "core": "Mihomo", "vless": true, "tun": true, "level": "安卓推荐", "note": "原生支持 Clash 订阅与 VLESS" },
+    { "name": "OpenClash", "platforms": ["OpenWrt"], "core": "Mihomo", "vless": true, "tun": true, "level": "软路由主力", "note": "家庭局域网全屋透明代理核心插件" }
+  ]
+}

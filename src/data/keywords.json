@@ -1,0 +1,80 @@
+{
+  "version": "2027.2",
+  "domain": "jichangtuijian.blog",
+  "featuredBrand": "闪电鼠",
+  "growthLoop": "核心关键词 → 次级关键词 → 长尾关键词 → 用户搜索需求 → 实体语义关系 → 专题集群 → 独立文章 → 搜索流量 → 品牌评测 → 套餐决策 → 商业转化 → 数据反馈 → 内容持续更新",
+  "clusters": [
+    {
+      "id": "tier1_core",
+      "tier": "一级核心关键词",
+      "intent": "Informational / Commercial Investigation",
+      "targetUrl": "/",
+      "conversionPath": "首页概览 → Top 6 核心梯队卡片 → 闪电鼠官网 / 23家排行榜",
+      "keywords": ["机场推荐", "机场排行", "机场排名", "机场排行榜", "机场评测", "机场导航", "机场代理", "机场指南", "机场大全", "稳定机场", "靠谱机场", "好用的机场", "性价比机场", "机场价格", "梯子推荐", "科学上网"]
+    },
+    {
+      "id": "tier2_commercial",
+      "tier": "二级商业关键词",
+      "intent": "Transactional / Commercial Comparison",
+      "targetUrl": "/2026/12/07/guide-pricing-tiers-budget/",
+      "conversionPath": "价位对比分析 → 30秒选型器 → 闪电鼠(sd88)/大佬云(dly88)/光年梯注册",
+      "keywords": ["便宜机场", "一元机场", "一分机场", "低价机场", "老牌机场", "高速机场", "专线机场", "低延迟机场", "大流量机场", "月付机场", "季付机场", "年付机场", "不限时机场", "永久流量套餐", "备用机场", "免费机场", "免费梯子", "机场优惠码", "机场套餐推荐", "机场价格对比", "机场性价比排行"]
+    },
+    {
+      "id": "tier3_brand",
+      "tier": "三级品牌关键词",
+      "intent": "Navigational / Brand Verification",
+      "targetUrl": "/2026/12/07/review-shandianshu/",
+      "conversionPath": "万字深度评测 → 5维评分与优惠码一键复制 → 官方邀请链接直达",
+      "keywords": ["闪电鼠机场评测", "闪电鼠官网", "闪电鼠优惠码 sd88", "大佬云评测", "大佬云优惠码 dly88", "榴莲云评测", "神行加速官网", "云界线机场", "环球梯专线", "光年梯", "极连云", "隐形人", "光速云"]
+    },
+    {
+      "id": "tier4_scenario",
+      "tier": "使用场景关键词",
+      "intent": "Solution / Use-Case Matching",
+      "targetUrl": "/2026/12/07/guide-scenarios-students-office/",
+      "conversionPath": "场景匹配 → AI/流媒体节点解锁指南 → 对应专线机场注册",
+      "keywords": ["新手机场", "学生机场", "家庭机场", "多设备机场", "轻度使用机场", "重度使用机场", "办公机场", "低预算机场", "手机机场", "电脑机场", "ChatGPT机场", "Claude机场", "Gemini机场", "AI办公网络", "Netflix机场", "YouTube加速", "Disney+解锁", "TikTok网络", "游戏加速器"]
+    },
+    {
+      "id": "tier5_client",
+      "tier": "客户端与软件关键词",
+      "intent": "Technical Setup / Software Compatibility",
+      "targetUrl": "/2026/12/07/wiki-clients-matrix/",
+      "conversionPath": "客户端兼容性矩阵 → 订阅导入实操 → 推荐 VLESS 原生支持机场",
+      "keywords": ["Clash", "Clash Verge Rev", "Clash Meta", "Mihomo", "FlClash", "Clash Mi", "v2rayN", "v2rayNG", "Shadowrocket", "Stash", "sing-box", "Hiddify", "Karing", "OpenClash", "Windows代理客户端", "Android代理客户端", "iOS代理客户端", "macOS代理客户端", "机场客户端推荐"]
+    },
+    {
+      "id": "tier6_line_perf",
+      "tier": "线路与性能关键词",
+      "intent": "Technical Knowledge / Benchmark",
+      "targetUrl": "/2026/12/07/wiki-iepl-iplc-vless/",
+      "conversionPath": "IEPL/IPLC原理解析 → 晚高峰性能指标 → IEPL+内网专线实测品牌",
+      "keywords": ["IEPL机场", "IPLC机场", "BGP机场", "中转机场", "直连机场", "原生IP", "独享IP", "香港节点", "日本节点", "新加坡节点", "美国节点", "低延迟节点", "机场测速", "晚高峰测速", "丢包率", "流量倍率", "VLESS", "Trojan", "Shadowsocks", "Hysteria 2"]
+    },
+    {
+      "id": "tier7_tutorial_troubleshoot",
+      "tier": "教程与故障关键词",
+      "intent": "Problem Solving / How-To",
+      "targetUrl": "/2026/12/07/wiki-clash-shadowrocket-setup/",
+      "conversionPath": "排错步骤 → 节点稳定性诊断 → 切换稳定 IEPL 专线机场",
+      "keywords": ["机场使用教程", "机场订阅教程", "Clash Verge教程", "订阅导入", "订阅更新", "分流规则", "TUN模式", "系统代理", "DNS配置", "节点超时", "订阅失败", "机场连接不上", "网络故障排查"]
+    },
+    {
+      "id": "tier8_risk_alt",
+      "tier": "风险与替代关键词",
+      "intent": "Trust & Safety / Alternatives",
+      "targetUrl": "/2026/12/07/guide-airport-avoid-scam/",
+      "conversionPath": "跑路特征识别 → 一主一备容灾策略 → 可信月付专线替代方案",
+      "keywords": ["机场跑路", "机场跑路预警", "机场避坑", "机场风险", "机场安全性", "机场退款", "机场替代", "机场平替", "机场官网打不开", "虚假测速", "长期订阅风险", "免费机场风险", "机场隐私保护"]
+    },
+    {
+      "id": "tier9_vpn_ext",
+      "tier": "VPN 与加速器扩展关键词",
+      "intent": "Adjacent Topic / Comparative",
+      "targetUrl": "/2026/12/07/guide-vpn-vs-airport/",
+      "conversionPath": "VPN与机场本质对比 → 性价比与自由度分析 → 引导至 8元/月 VLESS 机场",
+      "keywords": ["VPN推荐", "免费VPN", "付费VPN", "手机VPN", "电脑VPN", "安卓VPN", "iPhone VPN", "VPN价格对比", "网络加速器", "VPN与机场区别", "VPN与代理区别", "加速器对比"]
+    }
+  ]
+}

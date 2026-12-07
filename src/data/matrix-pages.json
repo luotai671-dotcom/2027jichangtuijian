@@ -1,0 +1,53 @@
+{
+  "best": [
+    { "slug": "cheap-jichang", "title": "2027 便宜机场推荐：10元以内稳定 IEPL 专线实测", "kw": "便宜机场推荐", "filter": "low", "tldr": "预算控制在 7–10 元/月完全能买到真 IEPL 专线与 VLESS 机场，首选闪电鼠（8元 · sd88）与光年梯（7元），切勿贪图 1 元包年公网超售盘。" },
+    { "slug": "cost-effective-jichang", "title": "2027 性价比机场推荐：月付低门槛与高带宽对比", "kw": "性价比机场推荐", "filter": "top6", "tldr": "性价比看“单GB成本 + 晚高峰不丢包 + 优惠码折扣”，8 元档闪电鼠（sd88）、大佬云（dly88）、榴莲云（ll88）综合性价比位居全榜前三。" },
+    { "slug": "iplc-iepl-jichang", "title": "2027 专线机场推荐：IEPL 与 IPLC 跨境专线实测", "kw": "专线机场推荐", "filter": "iplc", "tldr": "真专线不过拥堵的公网国际出口，晚高峰丢包率低于 0.5%；入门选 IEPL（闪电鼠/大佬云），高纯净度防风控选 IPLC（光速云/隐形人）。" },
+    { "slug": "high-end-jichang", "title": "2027 高端稳定机场推荐：商务办公与 IPLC 纯净专线", "kw": "高端稳定机场推荐", "filter": "high", "tldr": "对 IP 纯净度、高并发与敏感期稳定性要求极高的商务团队，推荐 15–30 元档隐形人（yxr888）、神行加速（sx0077）、灵动云（ld888）。" },
+    { "slug": "high-traffic-jichang", "title": "2027 大流量机场推荐：4K 观影与大文件下载不肉疼", "kw": "大流量机场推荐", "filter": "top6", "tldr": "看 4K 视频与拉取镜像建议选择 1x 基础倍率为主、提供 200GB–500GB 档位及 0.5x 下载节点的机场，如闪电鼠与神行加速。" },
+    { "slug": "monthly-jichang", "title": "2027 月付机场推荐：零套路低门槛月付试错清单", "kw": "月付机场推荐", "filter": "low", "tldr": "新用户第一单务必坚持月付实测 2–4 周晚高峰；闪电鼠、大佬云、榴莲云、环球梯、光年梯均开放 7–8 元灵活月付入口。" },
+    { "slug": "yearly-jichang", "title": "2027 年付机场推荐：老牌稳健长期持有怎么选", "kw": "年付机场推荐", "filter": "top6", "tldr": "仅建议对运营稳健、且自己已用月付实测满意的品牌考虑季付/年付，搭配优惠码 sd88 / dly88 可进一步摊薄月均成本。" },
+    { "slug": "pay-as-you-go-jichang", "title": "2027 按量付费机场推荐：不限时流量包与低频备用指南", "kw": "按量付费机场推荐", "filter": "low", "tldr": "每月使用不足 20GB 的低频用户，优先选择 7–8 元超低月费（光年梯/闪电鼠）或不限时流量包，避免包月流量过期浪费。" },
+    { "slug": "beginner-jichang", "title": "2027 新手入门机场推荐：一键导入零门槛上手榜单", "kw": "新手入门机场推荐", "filter": "top6", "tldr": "新手选机场最怕配置复杂、客服失联；推荐面板直观、支持 Clash Verge Rev 与小火箭一键导入的闪电鼠（sd88）与榴莲云（ll88）。" },
+    { "slug": "backup-jichang", "title": "2027 备用机场推荐：月均 7–8 元打造全年不断线容灾", "kw": "备用机场推荐", "filter": "low", "tldr": "没有任何单家机场能保证 100% 物理零维护；花 7 元配光年梯或 8 元配环球梯（hq66）作为第二条热备订阅，1 秒切换不断网。" },
+    { "slug": "clash-jichang", "title": "2027 Clash 专用机场推荐：完美适配 Mihomo / Verge Rev", "kw": "Clash专用机场推荐", "filter": "top6", "tldr": "全榜 23 家专线机场均原生支持 Clash YAML 订阅与 VLESS 协议，配合 Clash Verge Rev 的 Rule 分流与 TUN 模式开箱即用。" },
+    { "slug": "shadowrocket-jichang", "title": "2027 iPhone 小火箭机场推荐：Shadowrocket 原生支持", "kw": "iPhone小火箭机场推荐", "filter": "top6", "tldr": "苹果端小火箭最看重 VLESS 轻量化省电与 5G/Wi-Fi 切换秒重连，闪电鼠、大佬云、榴莲云均支持面板一键唤起导入。" },
+    { "slug": "unlimited-devices-jichang", "title": "2027 不限设备数机场推荐：家庭软路由与多端并发", "kw": "不限设备数机场推荐", "filter": "mid", "tldr": "手机、电脑、平板与软路由 OpenClash 同时在线，推荐并发限制宽松的云界线（yjx888）、神行加速（sx0077）与闪电鼠高阶套餐。" },
+    { "slug": "ai-jichang", "title": "2027 AI 工具专用机场推荐（ChatGPT / Claude / Gemini）", "kw": "AI工具专用机场推荐", "filter": "top6", "tldr": "AI 办公与编程最怕香港 IP 报错与频繁封号；闪电鼠（sd88）、神行加速（sx0077）与隐形人（yxr888）的新/日/美节点纯净度极高。" },
+    { "slug": "streaming-jichang", "title": "2027 流媒体解锁机场推荐（Netflix 4K / Disney+ / TVB）", "kw": "流媒体解锁机场推荐", "filter": "top6", "tldr": "流畅解锁 Netflix 非自制剧与 Disney+ 4K，需要 25Mbps+ 晚高峰带宽与原生/DNS 解锁落地，首推闪电鼠、榴莲云与环球梯。" },
+    { "slug": "tiktok-jichang", "title": "2027 TikTok 跨境运营机场推荐：高纯净 IP 防 0 播放", "kw": "TikTok跨境运营机场推荐", "filter": "high", "tldr": "TikTok 矩阵养号与跨境店铺后台对 IP 纯净度要求极高，建议选用 IPLC 专线的隐形人（yxr888）或灵动云（ld888）并固定国家节点。" },
+    { "slug": "cn-optimized-jichang", "title": "2027 三网优化机场推荐：电信 / 联通 / 移动晚高峰稳连", "kw": "三网优化机场推荐", "filter": "top6", "tldr": "国内多线 BGP 入口叠加 IEPL+内网专线（如闪电鼠、环球梯），能同时兼顾电信 CN2/日新、移动港新与联通全线低延迟。" }
+  ],
+  "guides": [
+    { "slug": "what-is-jichang", "title": "机场是什么与工作原理：一文看懂跨境代理底层逻辑", "kw": "机场是什么与工作原理", "tldr": "“机场”是提供跨境代理节点订阅服务的俗称（早期因客户端图标为纸飞机而得名）。它通过国内入口服务器 + 跨境专线（IEPL/IPLC）+ 海外落地机，将你的加密请求安全转发至目标海外网站。" },
+    { "slug": "how-to-choose", "title": "2027 机场怎么选不踩坑：四大核心筛选标准与红线", "kw": "机场怎么选不踩坑", "tldr": "避坑核心四步：看线路（选 IEPL/IPLC 专线）、看协议（选 VLESS）、看计费（先月付试错）、看口碑（查独立档案与风险信号），远离一元包年超售盘。" },
+    { "slug": "quick-start", "title": "零基础新手上手教程：从注册购买到 3 分钟连上外网", "kw": "零基础新手上手教程", "tldr": "只需三步：在排行榜选定支持月付的机场（如闪电鼠 sd88）→ 下载安装 Clash Verge Rev 或小火箭 → 一键导入订阅并开启 Rule 规则模式。" },
+    { "slug": "line-types-explained", "title": "专线、中转与直连的区别：为什么晚高峰速度差十倍？", "kw": "专线、中转与直连的区别", "tldr": "直连直接暴露在公网防火墙与拥堵出口下；普通中转只优化了前半段；而 IEPL/IPLC 专线跨境段完全绕开公网拥堵出口，晚高峰丢包率低于 0.5%。" },
+    { "slug": "how-much-data", "title": "每月流量买多少合适？100GB / 200GB / 500GB 实测消耗参考", "kw": "每月流量买多少合适", "tldr": "纯查资料与 AI 对话每月约 30–60GB；每天看 1 小时 1080p/4K 视频每月约 100–150GB；重度 4K 追剧或家庭共享建议 300GB 以上。" },
+    { "slug": "anti-scam-guide", "title": "2027 机场防跑路与避坑指南：四大高危前兆与容灾方案", "kw": "机场防跑路与避坑指南", "tldr": "看到“突然砍掉月付只卖年付”“工单 72 小时不回”“节点大面积缩水”立即停止续费；用“闪电鼠 8元 + 光年梯 7元”搭建双线容灾最稳妥。" }
+  ],
+  "wiki": [
+    { "slug": "subscription-guide", "title": "订阅链接是什么及如何转换：Clash / V2Ray / sing-box 通用指南", "kw": "订阅链接是什么及如何转换", "tldr": "订阅链接是一串包含你所有节点配置与到期信息的 HTTPS URL。优先使用机场面板原生提供的 Clash/Mihomo 或小火箭专用链接，避免使用来路不明的第三方在线转换网站。" },
+    { "slug": "latency-and-multiplier", "title": "节点延迟、丢包与流量倍率解析：测速看懂这三项指标", "kw": "节点延迟、丢包与流量倍率解析", "tldr": "延迟（ms）反映响应快慢，丢包率决定网页是否转圈卡死，倍率（0.5x/1x/2x/5x）决定流量扣除比例；日常使用优先选 1x 倍率且晚高峰无丢包的专线节点。" },
+    { "slug": "protocols-comparison", "title": "主流代理协议对比：Shadowsocks / Trojan / VLESS / Hysteria 2", "kw": "主流代理协议对比", "tldr": "2027 年在 IEPL/IPLC 专线环境下，VLESS 因零冗余加密、握手快、移动端省电成为绝对主流；Trojan 次之；Hysteria 2 适合特定 UDP 弱网环境。" },
+    { "slug": "iepl-iplc-wiki", "title": "IEPL 与 IPLC 内网专线科普：为什么不过墙就能稳定高速？", "kw": "IEPL与IPLC内网专线科普", "tldr": "IEPL（国际以太网专线）与 IPLC（国际专线电路）均为运营商点对点专用跨境通道，不经过公网国际出口与常规 DPI 检测，是晚高峰稳定的物理基石。" },
+    { "slug": "native-residential-ip", "title": "原生 IP 与家宽 IP 区别：对 Netflix 与 TikTok 解锁的影响", "kw": "原生IP与家宽IP区别", "tldr": "原生 IP 指服务器所属机房 IP 注册地与实际所在地一致；家宽 IP（住宅 ISP）更贴近真实家庭宽带，对 TikTok 养号与极严苛流媒体风控通过率最高。" },
+    { "slug": "rules-and-tun-mode", "title": "规则分流与 TUN 模式配置原理：国内外互不干扰与终端接管", "kw": "规则分流与TUN模式配置原理", "tldr": "Rule 规则模式通过 GeoIP/域名列表实现“国内直连、海外走代理”；TUN 模式创建虚拟网卡接管终端 git/curl、Docker 与 Cursor 流量，两者结合体验最佳。" },
+    { "slug": "clash-verge-tutorial", "title": "Clash Verge Rev 安装与配置教程（2027 Windows / macOS 版）", "kw": "Clash Verge Rev安装与配置教程", "tldr": "从 GitHub 下载安装 Mihomo 内核的 Clash Verge Rev → 导入订阅 → 开启 Rule 规则与系统代理 → 需要终端/Cursor 时开启服务模式与 TUN 开关。" },
+    { "slug": "shadowrocket-tutorial", "title": "iOS 小火箭（Shadowrocket）配置教程：防锁区下载与 VLESS 导入", "kw": "iOS小火箭配置教程", "tldr": "仅在蓝色 App Store 内切换外区 ID 下载正版 Shadowrocket（切勿登录 iCloud），随后点击面板一键导入，并将全局路由设为「配置 (Config)」。" },
+    { "slug": "v2rayn-tutorial", "title": "Windows v2rayN 配置教程：Xray / sing-box 双核切换与路由设置", "kw": "Windows v2rayN配置教程", "tldr": "v2rayN 是 Windows 经典开源客户端，支持 VLESS 原生节点与自定义分流，导入订阅后选择「绕过大陆」路由规则并开启系统代理或 Tun 模式即可。" },
+    { "slug": "android-client-tutorial", "title": "Android v2rayNG / FlClash / Clash Meta 安卓客户端与防杀教程", "kw": "Android安卓客户端教程", "tldr": "安卓端首选 FlClash 或 v2rayNG；务必在系统电池设置中设为「无限制」并锁定后台多任务卡片，防止锁屏 3 分钟后断网。" },
+    { "slug": "singbox-stash-tutorial", "title": "sing-box 与 Stash 进阶教程：全平台统一内核与 YAML 覆写", "kw": "sing-box与Stash进阶教程", "tldr": "sing-box 以极低内存占用支持全平台 VLESS 路由；Stash 则是苹果生态下完美兼容 Clash 规则与脚本覆写的进阶利器。" },
+    { "slug": "ai-network-setup", "title": "ChatGPT / Claude / Gemini 终端与网页防风控网络设置", "kw": "AI终端与网页防风控网络设置", "tldr": "严禁使用香港节点，务必锁定新加坡/日本/美国固定节点；终端 CLI 与 Cursor 需开启 TUN 模式，并配合干净 IP 专线避免触发 Cloudflare 拦截。" }
+  ],
+  "help": [
+    { "slug": "connection-timeout-fix", "title": "机场连不上 / 节点全部超时（Timeout）排查 6 步指南", "kw": "机场连不上节点全部超时排查", "tldr": "70% 的全部节点超时是因为设备本地时间与北京时间误差超过 90 秒导致 TLS 握手失败；校准自动同步时间并关闭冲突 VPN 即可秒恢复。" },
+    { "slug": "subscription-update-fix", "title": "订阅更新失败（Network Error / 403）解决方法汇总", "kw": "订阅更新失败解决方法", "tldr": "若主订阅域名被 DNS 污染，先连上任意可用旧节点并勾选「通过代理更新订阅」，或前往官网面板复制最新备用订阅地址。" },
+    { "slug": "slow-speed-fix", "title": "晚高峰速度慢卡顿优化：三网宽带节点匹配与协议切换", "kw": "晚高峰速度慢卡顿优化", "tldr": "电信优先测日/新，移动优先测港/新；协议优先切 VLESS，若仍卡顿则说明当前线路为公网超售，建议升级至 IEPL 专线机场。" },
+    { "slug": "proxy-not-working-fix", "title": "客户端已开启但软件不走代理怎么办？（浏览器插件与 TUN 排查）", "kw": "客户端已开启但软件不走代理", "tldr": "首先停用浏览器旧版 SwitchyOmega 插件避免端口冲突；其次针对终端、Docker、Cursor 等不走系统代理的程序，开启 TUN 虚拟网卡模式。" },
+    { "slug": "official-site-access", "title": "机场官网打不开 / 最新防失联发布地址获取方法", "kw": "机场官网打不开防失联地址", "tldr": "官网白屏多为域名被本地屏蔽而非跑路；可先挂代理再打开，或通过本站 23 家排行榜与独立品牌档案获取最新可用跳转入口。" },
+    { "slug": "high-data-usage-fix", "title": "流量异常消耗过快原因：全局模式、高倍率与 P2P 偷跑排查", "kw": "流量异常消耗过快原因", "tldr": "立刻检查三项：是否误开 Global 全局模式、是否连着 3x/5x 高倍率节点看 4K、以及迅雷/网盘/Steam 下载是否走了代理。" },
+    { "slug": "changelog", "title": "2027机场推荐站点更新日志（数据同步与功能迭代记录）", "kw": "站点更新日志", "tldr": "记录 jichangtuijian.blog 的 23 家品牌数据校对、Pagefind 全文搜索上线、20 大热搜专题及全站 SEO/GEO 结构化升级历程。" },
+    { "slug": "about-disclaimer", "title": "关于本站、免责声明与隐私保护政策（TG: @ace668811）", "kw": "关于本站免责声明与隐私政策", "tldr": "本站提供独立评测与可核验数据参考，明确标注商业推广披露，不冒充品牌官方且不收集用户个人订阅隐私。" }
+  ]
+}

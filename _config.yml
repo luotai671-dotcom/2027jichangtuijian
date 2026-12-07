@@ -1,0 +1,115 @@
+# Hexo Configuration - 2027机场推荐 (2027jichangtj.vip)
+
+# Site
+title: 2027机场推荐
+subtitle: '8元起稳连不卡顿！23家实测 IEPL/IPLC 专线梯子排行榜（附优惠码与防跑路避坑）'
+description: '2027机场推荐 (2027jichangtj.vip) 专注 2027 年高性价比 IEPL/IPLC 专线与 VLESS 协议机场深度评测、晚高峰测速对比、ChatGPT/Claude/Netflix 解锁实测及客户端配置指南。'
+keywords:
+  - 2027机场推荐
+  - 闪电鼠
+  - 大佬云
+  - 榴莲云
+  - 神行加速
+  - 云界线
+  - 环球梯
+  - IEPL专线机场
+  - IPLC专线
+  - VLESS机场
+author: 2027机场推荐评测组
+language: zh-CN
+timezone: Asia/Shanghai
+
+# URL
+url: https://2027jichangtj.vip
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: true
+  trailing_html: true
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+  - 'robots.txt'
+  - 'llms.txt'
+  - '_redirects'
+  - '3033186150d4e3c3a4af4013e80818f3.txt'
+  - 'methodology.html'
+  - 'go.html'
+
+# Writing
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: true
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+
+# Home page setting
+index_generator:
+  path: ''
+  per_page: 12
+  order_by: -date
+
+# Category & Tag
+default_category: 深度评测
+category_map:
+  深度评测: reviews
+  教程百科: wiki
+  选型避坑: guides
+tag_map:
+
+# Metadata elements
+meta_generator: false
+
+# Date / Time format
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+updated_option: 'mtime'
+
+# Pagination
+per_page: 12
+pagination_dir: page
+
+# Extensions
+theme: next
+
+# Sitemap
+sitemap:
+  path: sitemap.xml
+  rel: false
+  tags: true
+  categories: true
+
+# Feed
+feed:
+  enable: true
+  type: atom
+  path: atom.xml
+  limit: 20
+
+# Local Search
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html

@@ -1,0 +1,98 @@
+# NexT Theme Configuration - Gemini Two-Column Scheme
+
+# Scheme
+scheme: Gemini
+
+# Dark Mode
+darkmode: false
+
+# Site Logo & Favicon
+favicon:
+  small: /images/favicon.svg
+  medium: /images/favicon.svg
+
+# Menu (Left Fixed Navigation)
+menu:
+  home: / || fa fa-home
+  recommend: /recommend/ || fa fa-star
+  ranking: /ranking/ || fa fa-trophy
+  compare: /compare/ || fa fa-balance-scale
+  reviews: /reviews/ || fa fa-flask
+  tutorial: /tutorial/ || fa fa-book
+  topics: /topics/ || fa fa-layer-group
+  nav: /nav/ || fa fa-compass
+  tools: /tools/ || fa fa-calculator
+  about: /about/ || fa fa-info-circle
+
+menu_settings:
+  icons: true
+  badges: true
+
+# Sidebar (Left Column: Navigation + Overview/TOC)
+sidebar:
+  position: left
+  width_expanded: 310
+  display: always
+  padding: 18
+  offset: 12
+  onmobile: false
+
+# Site State (Overview counters in left sidebar)
+site_state: true
+
+# Table of Contents in Sidebar
+toc:
+  enable: true
+  number: true
+  wrap: false
+  expand_all: false
+  max_depth: 4
+
+# Back to Top
+back2top:
+  enable: true
+  sidebar: true
+  scrollpercent: true
+
+# Reading Progress
+reading_progress:
+  enable: true
+  position: top
+  color: "#d97706"
+  height: 3px
+
+# Local Search
+local_search:
+  enable: true
+  trigger: auto
+  top_n_per_article: 2
+  unescape: false
+  preload: false
+
+# Footer
+footer:
+  since: 2026
+  icon:
+    name: fa fa-bolt
+    animated: true
+    color: "#d97706"
+  copyright: "2027机场推荐 (2027jichangtj.vip) · 实测 23 家 IEPL/IPLC 专线与 VLESS 机场"
+  powered: false
+
+# SEO & Social
+seo: true
+index_with_subtitle: true
+canonical: true
+
+# Codeblock
+codeblock:
+  copy_button:
+    enable: true
+    style: mac
+
+# Custom Files
+custom_file_path:
+  style: source/_data/styles.styl
+  sidebar: source/_data/sidebar.njk
+  footer: source/_data/footer.njk
+  bodyEnd: source/_data/body-end.njk

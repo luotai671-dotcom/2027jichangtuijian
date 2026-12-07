@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>客观规格分与安全风险评级体系 - 2027机场推荐 (2027jichangtj.vip)</title>
+  <meta name="description" content="2027机场推荐独立评测方法论：100分制客观规格分量化细则、加分制跑路风险评级标准、高低分实战测算拆解、排行榜综合加权算法与四步选购决策指南。" />
+  <meta name="robots" content="index, follow" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "客观规格分高是否代表实际测速一定最快？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不一定。客观规格分衡量的是公开套餐规则下的性价比、协议先进度与运营稳健度；实际下载速度还受用户本地宽带运营商、所在城市以及晚高峰国际路由拥堵情况影响。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "为什么部分老牌机场的客观规格分反而不算特别高？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "部分老牌服务商定价偏高、入门门槛高或仍保留老旧加密协议，在“最低试错成本”与“单GB性价比”维度会失分，但这并不否认其长期运营积累的稳定性。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "品牌调价或更改套餐规则后，本站多久同步更新？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "本站采用单一 JSON 数据底座驱动全站页面，核验确认套餐价格或优惠码变动后，通常在 24 至 72 小时内完成全站同步重新构建。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "普通用户能否自行套用这套公式计算其他机场的得分？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "完全可以。只需对照本文板块二的六大维度权重表（总分 100 分），逐项核对目标服务商公开的协议、成立时间、月付最低价与单 GB 流量成本即可自行打分。"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --accent: #0ea5e9;
+      --success: #059669;
+      --warning: #d97706;
+      --danger: #dc2626;
+      --border: #e2e8f0;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 15px;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 24px 18px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; font-size: 13px; color: var(--muted); }
+    .topbar a { color: var(--primary); text-decoration: none; font-weight: 600; }
+
+    /* Featured Hero Banner */
+    .featured-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #1e3a8a 100%);
+      color: #f8fafc;
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14);
+    }
+    .fb-tag { display: inline-block; background: linear-gradient(90deg, #2563eb, #0ea5e9); color: #fff; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+    .fb-title { margin: 0 0 8px; font-size: 24px; color: #fff; }
+    .fb-summary { margin: 0 0 14px; color: #cbd5e1; font-size: 14px; }
+    .fb-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .pill { font-size: 12px; padding: 3px 10px; border-radius: 6px; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18); color: #e2e8f0; }
+    .pill-plan { background: rgba(14, 165, 233, 0.2); border-color: rgba(56, 189, 248, 0.45); color: #bae6fd; font-weight: 600; }
+    .fb-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.12); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 9px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; text-decoration: none; cursor: pointer; border: none; transition: all 0.15s ease; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-ghost { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.2); }
+    .copy-btn { background: #dbeafe; color: #1d4ed8; border: 1px dashed #60a5fa; padding: 7px 12px; border-radius: 7px; font-size: 13px; font-weight: 700; cursor: pointer; }
+    .copy-btn:hover { background: #2563eb; color: #fff; border-style: solid; }
+    .disclosure { font-size: 12px; color: #94a3b8; margin-top: 10px; }
+
+    /* Anchor TOC */
+    .toc-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px; margin-bottom: 24px; }
+    .toc-card h2 { margin: 0 0 12px; font-size: 17px; }
+    .toc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px; }
+    .toc-item { display: block; padding: 7px 10px; border-radius: 8px; background: var(--surface-alt); color: var(--text); text-decoration: none; font-size: 13px; font-weight: 500; transition: background 0.15s; }
+    .toc-item:hover { background: #e0f2fe; color: #0369a1; }
+
+    /* Content Sections */
+    .section-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 20px; }
+    .section-card h2 { margin: 0 0 12px; font-size: 19px; padding-bottom: 8px; border-bottom: 2px solid var(--surface-alt); color: #0f172a; }
+    .section-card p { margin: 0 0 12px; color: #334155; }
+    .section-card ul { margin: 0; padding-left: 20px; color: #334155; }
+    .section-card li { margin-bottom: 6px; }
+
+    /* Responsive Scrollable Table */
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 580px; }
+    th { background: #f8fafc; text-align: left; padding: 10px 12px; border-bottom: 2px solid var(--border); font-weight: 700; white-space: nowrap; }
+    td { padding: 10px 12px; border-bottom: 1px solid #f1f5f9; vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+
+    /* Badges & Callouts */
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+    .badge-low { background: #dcfce7; color: #166534; }
+    .badge-mid { background: #fef3c7; color: #92400e; }
+    .badge-high { background: #fee2e2; color: #991b1b; }
+    .callout { background: #eff6ff; border-left: 4px solid var(--primary); padding: 12px 14px; border-radius: 0 8px 8px 0; font-size: 13px; color: #1e3a8a; margin-top: 12px; }
+
+    /* 4-Step Cards */
+    .steps-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 14px; }
+    .step-box { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+    .step-num { font-size: 22px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+    .step-title { font-weight: 700; font-size: 15px; margin-bottom: 6px; }
+    .step-desc { font-size: 13px; color: var(--muted); }
+
+    /* FAQ Details */
+    details { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; font-size: 14px; }
+    details p { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+
+    .toast { position: fixed; bottom: 24px; right: 24px; background: #0f172a; color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; opacity: 0; transform: translateY(8px); transition: all 0.2s; pointer-events: none; z-index: 999; }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 640px) {
+      .toc-grid { grid-template-columns: 1fr; }
+      .featured-banner, .section-card { padding: 18px; }
+      .fb-title { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="topbar">
+      <span><strong>2027机场推荐</strong> · 独立量化评测方法论</span>
+      <div><a href="index.html">返回主站首页</a> · <a href="ranking/index.html">23家完整榜单</a> · <a href="compare/index.html">横向对比工具</a></div>
+    </nav>
+
+    <!-- 1. 顶部首推横幅卡片（占位符数据） -->
+    <section class="featured-banner" aria-label="精选推荐位">
+      <span class="fb-tag">编辑部严选 · 占位演示模板</span>
+      <h1 class="fb-title">示例云节点（DemoNode）</h1>
+      <p class="fb-summary">全节点搭载跨境专线与轻量化传输协议，兼顾低门槛月付试错与多终端流畅分流体验（此处可替换为你的主推品牌文案）。</p>
+      <div class="fb-pills">
+        <span class="pill">成立：2023年</span>
+        <span class="pill">线路：IEPL / 内网专线</span>
+        <span class="pill">设备：不限设备数 / 5台并发</span>
+        <span class="pill">安全评级：低风险</span>
+      </div>
+      <div class="fb-pills">
+        <span class="pill pill-plan">轻量月付 10元 / 100GB</span>
+        <span class="pill pill-plan">主力月付 20元 / 300GB</span>
+        <span class="pill pill-plan">不限时流量包 45元 / 200GB</span>
+      </div>
+      <div class="fb-actions">
+        <button type="button" class="copy-btn" data-code="DEMO88" title="点击复制优惠码">优惠码：DEMO88（点击复制）</button>
+        <a class="btn btn-primary" href="/go.html?target=sample-node" target="_blank" rel="nofollow sponsored noopener noreferrer">前往官网 →</a>
+        <a class="btn btn-ghost" href="#sec-1">查看评测说明</a>
+      </div>
+      <div class="disclosure">注：以上为占位演示数据；含推广链接，通过链接注册可能为本站带来佣金。</div>
+    </section>
+
+    <!-- 2. 页内快速导航目录 -->
+    <nav class="toc-card" aria-label="页内快速导航目录">
+      <h2>页内快速导航目录</h2>
+      <div class="toc-grid">
+        <a class="toc-item" href="#sec-1">01. 【客观规格分】是什么，不是什么</a>
+        <a class="toc-item" href="#sec-2">02. 量化评分细则与权重公式</a>
+        <a class="toc-item" href="#sec-3">03. 实战测算演示（高低分案例拆解）</a>
+        <a class="toc-item" href="#sec-4">04. 评分模型的局限性说明</a>
+        <a class="toc-item" href="#sec-5">05. 安全与跑路风险评级标准</a>
+        <a class="toc-item" href="#sec-6">06. 数据采集标准与核验机制</a>
+        <a class="toc-item" href="#sec-7">07. 全站数据同步与更新机制</a>
+        <a class="toc-item" href="#sec-8">08. 为什么选定这六大评估维度</a>
+        <a class="toc-item" href="#sec-9">09. 为什么不将测速结果纳入公式</a>
+        <a class="toc-item" href="#sec-10">10. 全站排行榜综合加权算法</a>
+        <a class="toc-item" href="#sec-11">11. 【客观规格分】与【风险评级】对比</a>
+        <a class="toc-item" href="#sec-12">12. 四步选购决策指南</a>
+        <a class="toc-item" href="#sec-13">13. 常见问题解答（FAQ）</a>
+      </div>
+    </nav>
+
+    <!-- 板块一 -->
+    <section id="sec-1" class="section-card">
+      <h2>板块一：【客观规格分】是什么，不是什么</h2>
+      <p><strong>【客观规格分】</strong>是本站建立的一套基于公开套餐规则的 <strong>100 分制量化指标</strong>，专门用来衡量某家机场服务「对普通用户的性价比、试错友好度与基础技术规格完备度」。</p>
+      <ul>
+        <li><strong>它是什么</strong>：对协议先进性、运营年限、月付门槛、单 GB 流量价格、多端限制与售后灵活度的客观加权汇总。</li>
+        <li><strong>它不是什么</strong>：它<strong>不是</strong>主观推荐榜单，也<strong>不是</strong>单次测速跑分截图，更不代表对任何第三方品牌运营存续的绝对担保。</li>
+      </ul>
+    </section>
+
+    <!-- 板块二 -->
+    <section id="sec-2" class="section-card">
+      <h2>板块二：量化评分细则与权重公式</h2>
+      <p>所有纳入数据库的服务商均按以下六大核心评估维度进行百分制核算（满分 100 分）：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>评估维度</th><th>满分权重</th><th>核心考察指标与给分逻辑</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. 传输协议与线路质量</strong></td><td><strong>30 分</strong></td><td>是否部署 IEPL/IPLC 等跨境专线，以及是否支持 VLESS / Trojan 等低开销现代协议。</td></tr>
+            <tr><td><strong>2. 稳定运营周期</strong></td><td><strong>20 分</strong></td><td>域名与面板公开运营时长（满 2 年以上获高分，新开站按月梯度折算）。</td></tr>
+            <tr><td><strong>3. 最低入门试错成本</strong></td><td><strong>15 分</strong></td><td>是否支持月付，且最低月付门槛是否控制在 10 元以内或 15 元以内。</td></tr>
+            <tr><td><strong>4. 单 GB 流量性价比</strong></td><td><strong>15 分</strong></td><td>结合主力套餐月费与可用流量（含倍率折算），计算单位流量成本。</td></tr>
+            <tr><td><strong>5. 多端兼容与设备限制</strong></td><td><strong>10 分</strong></td><td>对 Clash Verge Rev、Shadowrocket、sing-box 的原生订阅支持度及同时在线设备上限。</td></tr>
+            <tr><td><strong>6. 套餐灵活度与售后保障</strong></td><td><strong>10 分</strong></td><td>是否提供按量不限时包、工单响应效率、是否有清晰的使用文档与公告通道。</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 板块三 -->
+    <section id="sec-3" class="section-card">
+      <h2>板块三：实战测算演示（高低分案例拆解）</h2>
+      <p>以下选取两个匿名化测试样本，逐项演示【客观规格分】的计算过程：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>评估维度（满分）</th><th>样本 A：高分低风险老牌代表</th><th>样本 B：高配置但高风险新站代表</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>传输协议与线路质量（30分）</td><td>28 分（IEPL 专线 + VLESS）</td><td>26 分（宣称 IPLC，缺少拓扑说明）</td></tr>
+            <tr><td>稳定运营周期（20分）</td><td>18 分（稳定运营超过 3 年）</td><td>4 分（上线仅 2 个月）</td></tr>
+            <tr><td>最低入门试错成本（15分）</td><td>14 分（支持 8–10 元月付）</td><td>5 分（关闭月付，仅售季付/年付）</td></tr>
+            <tr><td>单 GB 流量性价比（15分）</td><td>13 分（流量充足且无高倍率坑）</td><td>12 分（标称大流量但条款模糊）</td></tr>
+            <tr><td>多端兼容与设备限制（10分）</td><td>9 分（全客户端兼容，5 设备并发）</td><td>7 分（仅支持单一客户端格式）</td></tr>
+            <tr><td>套餐灵活度与售后（10分）</td><td>9 分（文档完善、工单响应快）</td><td>3 分（无公开售后与规则说明）</td></tr>
+            <tr><td><strong>合计总分（100分）</strong></td><td><strong>91 分（综合友好度高）</strong></td><td><strong>57 分（谨慎观望）</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 板块四 -->
+    <section id="sec-4" class="section-card">
+      <h2>板块四：评分模型的局限性说明</h2>
+      <ul>
+        <li><strong>侧重公开规格与价格</strong>：模型优先反映纸面性价比与试错成本，无法直接替代用户本地网络的真实连通体验。</li>
+        <li><strong>无法实时捕捉晚高峰带宽冗余</strong>：服务商后台节点的瞬时超售或临时线路割接，需结合近期实测与社区反馈交叉判断。</li>
+        <li><strong>依赖信息披露透明度</strong>：若某品牌未公开详细线路说明或设备限制，对应项只能按保守区间计分。</li>
+      </ul>
+    </section>
+
+    <!-- 板块五 -->
+    <section id="sec-5" class="section-card">
+      <h2>板块五：安全与跑路风险评级标准</h2>
+      <p>除规格分外，本站采用<strong>加分制风险预警模型</strong>独立评估潜在跑路与踩坑概率：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>风险触发项</th><th>风险加分</th><th>判定依据说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>运营不满两年 / 新域名上线</td><td>+1 至 +2 分</td><td>新站尚未经历长期敏感时期与资金周期考验。</td></tr>
+            <tr><td>线路类型未公开或含糊其辞</td><td>+1 分</td><td>仅标注“高速节点”而不说明中转或专线架构。</td></tr>
+            <tr><td>仅支持年付、关闭月付入口</td><td>+2 分</td><td>缺乏低成本月付试错窗口，资金锁定风险显著升高。</td></tr>
+            <tr><td>信息来源单一 / 长期未更新公告</td><td>+1 分</td><td>官网文档缺失、长期无节点维护记录或工单失联。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>评级划分：</strong> <span class="badge badge-low">0–1 分：低风险</span> &nbsp; <span class="badge badge-mid">2–3 分：中风险（建议仅月付）</span> &nbsp; <span class="badge badge-high">4 分以上：高风险（不建议长期投入）</span></p>
+    </section>
+
+    <!-- 板块六 -->
+    <section id="sec-6" class="section-card">
+      <h2>板块六：数据采集标准与核验机制</h2>
+      <p>本站收录的所有起步价格、流量配额、优惠码与协议参数，均交叉核对自各服务商公开官网套餐页与面板订阅信息。页面内均标注<strong>数据时效性提示</strong>，对于未提供公开依据或尚待核实的指标，一律明确标示“待核实”，绝不虚构测速数字。</p>
+    </section>
+
+    <!-- 板块七 -->
+    <section id="sec-7" class="section-card">
+      <h2>板块七：全站数据同步与更新机制</h2>
+      <p>本站采用<strong>单一 JSON 数据源驱动</strong>（统一维护于 <code>src/data/services.json</code> 与配套数据库），确保首页卡片、全站排行榜、横向对比工具与独立品牌档案的数据完全同源一致。最近一次全站数据校对与同步日期：<strong>2026-12-07</strong>。</p>
+    </section>
+
+    <!-- 板块八 -->
+    <section id="sec-8" class="section-card">
+      <h2>板块八：为什么选定这六大评估维度</h2>
+      <ul>
+        <li><strong>协议与线路（30分）</strong>：直接决定晚高峰是否拥堵丢包、以及在移动端是否省电。</li>
+        <li><strong>运营周期（20分）</strong>：时间是最可靠的过滤器，能有效筛除短期收割型站点。</li>
+        <li><strong>试错成本（15分）</strong>：月付门槛越低，用户在本地宽带测试不满意时的沉没成本越低。</li>
+        <li><strong>单 GB 性价比（15分）</strong>：防止被“低月费但极少流量”或“高倍率节点”隐性消费。</li>
+        <li><strong>多端兼容（10分）</strong>：确保 Clash Verge Rev、Shadowrocket 等主流客户端开箱即用。</li>
+        <li><strong>灵活度与售后（10分）</strong>：保障遇到订阅更新或分流问题时能快速解决。</li>
+      </ul>
+    </section>
+
+    <!-- 板块九 -->
+    <section id="sec-9" class="section-card">
+      <h2>板块九：为什么不将测速结果纳入公式</h2>
+      <p>单次测速结果高度依赖测试者所在城市、宽带运营商（电信/联通/移动）、测试时段以及本地路由负载。将某一次“跑满千兆”的测速截图计入固定总分，反而容易误导不同地区的用户。因此本站将实测结果作为独立参考展示，保持客观规格公式的通用性与可复现性。</p>
+    </section>
+
+    <!-- 板块十 -->
+    <section id="sec-10" class="section-card">
+      <h2>板块十：全站排行榜综合加权算法</h2>
+      <p>在全站 <strong>10 分制综合推荐排行榜</strong> 中，我们结合真实使用反馈按以下 4 项权重进行综合加权：</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>综合加权维度</th><th>权重占比</th><th>考核重点</th></tr></thead>
+          <tbody>
+            <tr><td><strong>网络稳定性</strong></td><td><strong>40%</strong></td><td>晚高峰 20:00–23:00 丢包率、断流重连频率与多地可用率</td></tr>
+            <tr><td><strong>综合性价比</strong></td><td><strong>25%</strong></td><td>月付门槛、优惠码折扣力度与单位流量成本</td></tr>
+            <tr><td><strong>流媒体与 AI 解锁能力</strong></td><td><strong>20%</strong></td><td>Netflix 4K、Disney+、ChatGPT、Claude、Cursor 连通表现</td></tr>
+            <tr><td><strong>运营与售后保障</strong></td><td><strong>15%</strong></td><td>运营周期、工单响应速度与风险预警评级</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 板块十一 -->
+    <section id="sec-11" class="section-card">
+      <h2>板块十一：【客观规格分】与【风险评级】对比指南</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>对比维度</th><th>【客观规格分】</th><th>【安全与跑路风险评级】</th></tr></thead>
+          <tbody>
+            <tr><td><strong>解决什么问题</strong></td><td>衡量套餐参数是否划算、对新手是否友好</td><td>评估资金安全、跑路概率与信息透明度</td></tr>
+            <tr><td><strong>考察依据</strong></td><td>协议、专线类型、月付价、单GB成本、兼容度</td><td>运营时长、是否强制年付、公告与信息完整性</td></tr>
+            <tr><td><strong>呈现形式</strong></td><td>0–100 分量化总分（分数越高越友好）</td><td>加分制三档预警（低 / 中 / 高风险）</td></tr>
+            <tr><td><strong>决策用途</strong></td><td>同价位横向挑选性价比更高的方案</td><td>决定购买周期（月付试错还是长期持有）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><strong>组合选购建议：</strong>若遇到「客观规格分较高（如 80+），但风险评级为中/高风险（如新站）」的机场，建议<strong>严格采用月付模式</strong>，切勿贪图年付折扣一次性锁定大额资金。</div>
+    </section>
+
+    <!-- 板块十二 -->
+    <section id="sec-12" class="section-card">
+      <h2>板块十二：四步选购决策指南</h2>
+      <div class="steps-grid">
+        <div class="step-box"><div class="step-num">01</div><div class="step-title">明确需求筛选</div><div class="step-desc">先确定每月所需流量、常用设备系统及是否需要 ChatGPT/4K 解锁。</div></div>
+        <div class="step-box"><div class="step-num">02</div><div class="step-title">同价位横向对比</div><div class="step-desc">在同等预算区间内，优先对比【客观规格分】更高的专线品牌。</div></div>
+        <div class="step-box"><div class="step-num">03</div><div class="step-title">核查风险评级</div><div class="step-desc">查看成立年限、线路公开度与月付支持情况，避开高风险陷阱。</div></div>
+        <div class="step-box"><div class="step-num">04</div><div class="step-title">坚持月付实测</div><div class="step-desc">首月务必选择月付套餐，在本地晚高峰实测满意后再考虑长期续费。</div></div>
+      </div>
+    </section>
+
+    <!-- 板块十三 -->
+    <section id="sec-13" class="section-card">
+      <h2>板块十三：常见问题解答（FAQ）</h2>
+      <details>
+        <summary>1. 客观规格分高是否代表实际测速一定最快？</summary>
+        <p>不一定。客观规格分衡量的是公开套餐规则下的性价比、协议先进度与运营稳健度；实际下载速度还受用户本地宽带运营商、所在城市以及晚高峰国际路由拥堵情况影响。</p>
+      </details>
+      <details>
+        <summary>2. 为什么部分老牌机场的客观规格分反而不算特别高？</summary>
+        <p>部分老牌服务商定价偏高、入门门槛高或仍保留老旧加密协议，在“最低试错成本”与“单 GB 性价比”维度会失分，但这并不否认其长期运营积累的稳定性。</p>
+      </details>
+      <details>
+        <summary>3. 品牌调价或更改套餐规则后，本站多久同步更新？</summary>
+        <p>本站采用单一 JSON 数据底座驱动全站页面，核验确认套餐价格或优惠码变动后，通常在 24 至 72 小时内完成全站同步重新构建。</p>
+      </details>
+      <details>
+        <summary>4. 普通用户能否自行套用这套公式计算其他机场的得分？</summary>
+        <p>完全可以。只需对照本文板块二的六大维度权重表（总分 100 分），逐项核对目标服务商公开的协议、成立时间、月付最低价与单 GB 流量成本即可自行打分。</p>
+      </details>
+    </section>
+  </div>
+
+  <div id="toast" class="toast">已复制优惠码</div>
+
+  <script>
+    (function () {
+      var toast = document.getElementById('toast');
+      var timer;
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest('.copy-btn');
+        if (!btn) return;
+        var code = btn.getAttribute('data-code');
+        if (!code) return;
+        function show() {
+          toast.textContent = '已复制优惠码：' + code;
+          toast.classList.add('show');
+          clearTimeout(timer);
+          timer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(code).then(show);
+        } else {
+          var input = document.createElement('input');
+          input.value = code;
+          document.body.appendChild(input);
+          input.select();
+          document.execCommand('copy');
+          document.body.removeChild(input);
+          show();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
